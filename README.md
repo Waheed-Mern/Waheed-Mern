@@ -1,8 +1,8 @@
 # Hi there, I'm Muhammad Waheed 👋
 
-### 🚀 Aspiring MERN Stack & AI-Powered Developer | Frontend Trainee
+### 🚀 Frontend Developer Trainee | Aspiring AI-Powered MERN Stack Engineer
 
-I am a passionate tech enthusiast and a dedicated learner from Pakistan. Currently, I am building a rock-solid foundation in core web technologies like **HTML5, CSS3, and JavaScript**, while aggressively working my way up toward mastering the MERN stack and AI integrations. I believe in writing clean code, building in public, and continuous learning.
+I am a passionate tech enthusiast and a dedicated learner from Pakistan. Currently, I am building a rock-solid foundation in core web technologies like **HTML5, CSS3, and JavaScript**, while working my way up toward mastering the MERN stack and AI integrations. I believe in writing clean code, building in public, and continuous learning.
 
 ---
 
@@ -27,7 +27,7 @@ I am a passionate tech enthusiast and a dedicated learner from Pakistan. Current
 - **Languages & Core:** HTML5, CSS3, JavaScript (ES6+)
 - **Concepts:** Responsive Web Design, Logic Building, DOM Manipulation, Clean Coding
 - **Tools & Workflow:** Git, GitHub, VS Code
-- **Future Roadmap 📈:** React.js, Node.js, Express.js, MongoDB, and AI API Integrations (Gemini/OpenAI)
+- **Future Roadmap 📈:** React.js, Node.js, Express.js, MongoDB, and AI API Integrations
 
 ---
 
